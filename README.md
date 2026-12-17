@@ -1,6 +1,10 @@
 # Ittyavira C Abraham
 
 <p align="center">
+  <img src="ai_avatar.png" width="180" alt="Ittyavira C Abraham AI profile avatar" style="border-radius:50%;border:3px solid #67E8F9;box-shadow:0 0 24px #67E8F955"/>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=27&amp;duration=2500&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=60&amp;lines=AI%2FML+ENGINEER;GENERATIVE+AI+%7C+LLM+ENGINEERING;MACHINE+LEARNING+%7C+DEEP+LEARNING;BUILDING+INTELLIGENT+SYSTEMS;FROM+MODEL+TO+PRODUCTION" alt="AI Engineer introduction"/>
 </p>
 
